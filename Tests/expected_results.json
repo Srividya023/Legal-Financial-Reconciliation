@@ -1,0 +1,338 @@
+{
+  "description": "Expected reconciliation results for synthetic snapshots, keyed by invoice_id. Duplicate IDs are classified once and not treated as matched. Raw totals include duplicate rows.",
+  "snapshot_date": "2026-05-31",
+  "source_rows": 150,
+  "target_rows": 151,
+  "source_unique_invoice_ids": 150,
+  "target_unique_invoice_ids": 149,
+  "matched_invoice_ids": 137,
+  "affected_source_invoice_ids": 13,
+  "unexpected_target_invoice_ids": 2,
+  "total_exception_invoice_ids": 15,
+  "counts_by_issue_type": {
+    "billable_hours_mismatch": 2,
+    "client_matter_mapping_mismatch": 1,
+    "duplicate_invoice": 2,
+    "extra_invoice": 2,
+    "hourly_rate_mismatch": 2,
+    "missing_invoice": 3,
+    "payment_amount_mismatch": 3
+  },
+  "source_raw_totals": {
+    "billable_hours": "1921.50",
+    "recorded_fees": "787443.00",
+    "write_down": "17480.06",
+    "disbursements": "16412.50",
+    "invoice_amount": "786375.44",
+    "amount_paid": "362009.65",
+    "outstanding_balance": "424365.79"
+  },
+  "target_raw_totals": {
+    "billable_hours": "1913.70",
+    "recorded_fees": "779461.00",
+    "write_down": "17480.06",
+    "disbursements": "16582.50",
+    "invoice_amount": "778563.44",
+    "amount_paid": "340199.65",
+    "outstanding_balance": "438363.79"
+  },
+  "raw_variance_target_minus_source": {
+    "billable_hours": "-7.80",
+    "recorded_fees": "-7982.00",
+    "write_down": "0.00",
+    "disbursements": "170.00",
+    "invoice_amount": "-7812.00",
+    "amount_paid": "-21810.00",
+    "outstanding_balance": "13998.00"
+  },
+  "issues": [
+    {
+      "invoice_id": "INV-2026-0018",
+      "issue_type": "billable_hours_mismatch",
+      "primary_field": "billable_hours",
+      "source_row_count": 1,
+      "target_row_count": 1,
+      "changed_fields": {
+        "billable_hours": {
+          "source": "4.3",
+          "target": "6.3"
+        },
+        "recorded_fees": {
+          "source": "1462.00",
+          "target": "2142.00"
+        },
+        "invoice_amount": {
+          "source": "1702.00",
+          "target": "2382.00"
+        },
+        "outstanding_balance": {
+          "source": "1702.00",
+          "target": "2382.00"
+        }
+      },
+      "source_invoice_amount": "1702.00",
+      "target_invoice_amounts": [
+        "2382.00"
+      ]
+    },
+    {
+      "invoice_id": "INV-2026-0029",
+      "issue_type": "missing_invoice",
+      "primary_field": null,
+      "source_row_count": 1,
+      "target_row_count": 0,
+      "changed_fields": {},
+      "source_invoice_amount": "9954.00",
+      "target_invoice_amounts": []
+    },
+    {
+      "invoice_id": "INV-2026-0031",
+      "issue_type": "payment_amount_mismatch",
+      "primary_field": "amount_paid",
+      "source_row_count": 1,
+      "target_row_count": 1,
+      "changed_fields": {
+        "amount_paid": {
+          "source": "1817.75",
+          "target": "1642.75"
+        },
+        "outstanding_balance": {
+          "source": "5453.25",
+          "target": "5628.25"
+        }
+      },
+      "source_invoice_amount": "7271.00",
+      "target_invoice_amounts": [
+        "7271.00"
+      ]
+    },
+    {
+      "invoice_id": "INV-2026-0043",
+      "issue_type": "missing_invoice",
+      "primary_field": null,
+      "source_row_count": 1,
+      "target_row_count": 0,
+      "changed_fields": {},
+      "source_invoice_amount": "5494.50",
+      "target_invoice_amounts": []
+    },
+    {
+      "invoice_id": "INV-2026-0057",
+      "issue_type": "payment_amount_mismatch",
+      "primary_field": "amount_paid",
+      "source_row_count": 1,
+      "target_row_count": 1,
+      "changed_fields": {
+        "amount_paid": {
+          "source": "1780.00",
+          "target": "1630.00"
+        },
+        "outstanding_balance": {
+          "source": "5340.00",
+          "target": "5490.00"
+        }
+      },
+      "source_invoice_amount": "7120.00",
+      "target_invoice_amounts": [
+        "7120.00"
+      ]
+    },
+    {
+      "invoice_id": "INV-2026-0058",
+      "issue_type": "missing_invoice",
+      "primary_field": null,
+      "source_row_count": 1,
+      "target_row_count": 0,
+      "changed_fields": {},
+      "source_invoice_amount": "11281.00",
+      "target_invoice_amounts": []
+    },
+    {
+      "invoice_id": "INV-2026-0060",
+      "issue_type": "client_matter_mapping_mismatch",
+      "primary_field": "matter_id",
+      "source_row_count": 1,
+      "target_row_count": 1,
+      "changed_fields": {
+        "client_id": {
+          "source": "CL-10003",
+          "target": "CL-10009"
+        },
+        "client_name": {
+          "source": "Cedarvale Precision Systems Inc.",
+          "target": "Ironwillow Software Solutions LLC"
+        },
+        "matter_id": {
+          "source": "10003-0001",
+          "target": "10009-0002"
+        },
+        "matter_name": {
+          "source": "IP ownership advisory",
+          "target": "Trademark registration support"
+        }
+      },
+      "source_invoice_amount": "678.00",
+      "target_invoice_amounts": [
+        "678.00"
+      ]
+    },
+    {
+      "invoice_id": "INV-2026-0079",
+      "issue_type": "payment_amount_mismatch",
+      "primary_field": "amount_paid",
+      "source_row_count": 1,
+      "target_row_count": 1,
+      "changed_fields": {
+        "amount_paid": {
+          "source": "1824.30",
+          "target": "1574.30"
+        },
+        "outstanding_balance": {
+          "source": "1824.30",
+          "target": "2074.30"
+        }
+      },
+      "source_invoice_amount": "3648.60",
+      "target_invoice_amounts": [
+        "3648.60"
+      ]
+    },
+    {
+      "invoice_id": "INV-2026-0082",
+      "issue_type": "duplicate_invoice",
+      "primary_field": null,
+      "source_row_count": 1,
+      "target_row_count": 2,
+      "changed_fields": {},
+      "source_invoice_amount": "4619.00",
+      "target_invoice_amounts": [
+        "4619.00",
+        "4619.00"
+      ]
+    },
+    {
+      "invoice_id": "INV-2026-0090",
+      "issue_type": "duplicate_invoice",
+      "primary_field": null,
+      "source_row_count": 1,
+      "target_row_count": 2,
+      "changed_fields": {},
+      "source_invoice_amount": "5767.00",
+      "target_invoice_amounts": [
+        "5767.00",
+        "5767.00"
+      ]
+    },
+    {
+      "invoice_id": "INV-2026-0114",
+      "issue_type": "hourly_rate_mismatch",
+      "primary_field": "hourly_rate",
+      "source_row_count": 1,
+      "target_row_count": 1,
+      "changed_fields": {
+        "hourly_rate": {
+          "source": "315.00",
+          "target": "355.00"
+        },
+        "recorded_fees": {
+          "source": "5260.50",
+          "target": "5928.50"
+        },
+        "invoice_amount": {
+          "source": "5260.50",
+          "target": "5928.50"
+        },
+        "outstanding_balance": {
+          "source": "5260.50",
+          "target": "5928.50"
+        }
+      },
+      "source_invoice_amount": "5260.50",
+      "target_invoice_amounts": [
+        "5928.50"
+      ]
+    },
+    {
+      "invoice_id": "INV-2026-0123",
+      "issue_type": "hourly_rate_mismatch",
+      "primary_field": "hourly_rate",
+      "source_row_count": 1,
+      "target_row_count": 1,
+      "changed_fields": {
+        "hourly_rate": {
+          "source": "470.00",
+          "target": "495.00"
+        },
+        "recorded_fees": {
+          "source": "4324.00",
+          "target": "4554.00"
+        },
+        "invoice_amount": {
+          "source": "4324.00",
+          "target": "4554.00"
+        },
+        "outstanding_balance": {
+          "source": "4324.00",
+          "target": "4554.00"
+        }
+      },
+      "source_invoice_amount": "4324.00",
+      "target_invoice_amounts": [
+        "4554.00"
+      ]
+    },
+    {
+      "invoice_id": "INV-2026-0141",
+      "issue_type": "billable_hours_mismatch",
+      "primary_field": "billable_hours",
+      "source_row_count": 1,
+      "target_row_count": 1,
+      "changed_fields": {
+        "billable_hours": {
+          "source": "2.8",
+          "target": "4.3"
+        },
+        "recorded_fees": {
+          "source": "1078.00",
+          "target": "1655.50"
+        },
+        "invoice_amount": {
+          "source": "1318.00",
+          "target": "1895.50"
+        },
+        "outstanding_balance": {
+          "source": "1318.00",
+          "target": "1895.50"
+        }
+      },
+      "source_invoice_amount": "1318.00",
+      "target_invoice_amounts": [
+        "1895.50"
+      ]
+    },
+    {
+      "invoice_id": "INV-2026-0151",
+      "issue_type": "extra_invoice",
+      "primary_field": null,
+      "source_row_count": 0,
+      "target_row_count": 1,
+      "changed_fields": {},
+      "source_invoice_amount": null,
+      "target_invoice_amounts": [
+        "3544.00"
+      ]
+    },
+    {
+      "invoice_id": "INV-2026-0152",
+      "issue_type": "extra_invoice",
+      "primary_field": null,
+      "source_row_count": 0,
+      "target_row_count": 1,
+      "changed_fields": {},
+      "source_invoice_amount": null,
+      "target_invoice_amounts": [
+        "2832.00"
+      ]
+    }
+  ]
+}

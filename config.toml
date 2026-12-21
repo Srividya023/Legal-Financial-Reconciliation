@@ -1,0 +1,45 @@
+[client]
+# Hide developer options (such as Deploy) from the top-right toolbar
+toolbarMode = "minimal"
+
+# Mocha theme for the reconciliation dashboard.
+# Fonts are Streamlit's bundled Source Sans / Source Serif: no external downloads.
+
+[theme]
+base = "light"
+
+# Core palette
+backgroundColor = "#F5F0EA"           # main background
+secondaryBackgroundColor = "#EEE6DD"  # inputs, expander headers
+textColor = "#30241F"                 # primary text
+primaryColor = "#594235"              # primary buttons, active tab, focus
+linkColor = "#594235"
+borderColor = "#DDD0C5"
+showWidgetBorder = true
+
+# Shape and type
+baseRadius = "10px"
+buttonRadius = "8px"
+font = "sans-serif"
+headingFont = "serif"
+headingFontWeights = [500, 500, 500, 500, 500, 500]
+baseFontSize = 15
+
+# Data tables
+dataframeBorderColor = "#E6DBD1"
+dataframeHeaderBackgroundColor = "#F3ECE4"
+dataframeHeaderTextColor = "#806E63"
+
+# Restrained status colors for alerts and badges
+greenColor = "#4F6B47"
+greenBackgroundColor = "#E9EEE4"
+greenTextColor = "#3E5638"
+redColor = "#9A4A3A"
+redBackgroundColor = "#F6E7E2"
+redTextColor = "#7E3A2C"
+orangeColor = "#A8743A"
+orangeBackgroundColor = "#F6ECDF"
+orangeTextColor = "#7A5427"
+blueColor = "#806E63"
+blueBackgroundColor = "#EFE8E1"
+blueTextColor = "#5A4A40"
